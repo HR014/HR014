@@ -132,10 +132,6 @@ Desktop AI assistant inspired by Iron Man's F.R.I.D.A.Y.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hr014&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hr014&theme=github-compact&hide_border=true&area=true" />
-</p>
-
 ---
 
 <h2 id="contact">🤝 Let's Connect</h2>
