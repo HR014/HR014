@@ -82,27 +82,13 @@ Feel free to explore, collaborate, fork, or contribute to any project.
 <ul>
 <li><b>2020 – 2024:</b> B.E. in Information Technology – Core programming & web foundations.</li>
 <li><b>2023:</b> Built secure backend systems and frontend dashboards.</li>
-<li><b>2024 – Present:</b> Project Engineer, MCE — building internal web apps, BI dashboards, and automation tools alongside engineering work.</li>
-<li><b>Current Focus:</b> Full MERN stack architecture, Java/Spring Boot backend fundamentals, and a self-driven transition into Software Engineering roles.</li>
-</ul>
+<li><b>2024 – Present:</b> MCE — building internal web apps, BI dashboards, and automation tools alongside engineering work.</li>
+
 
 ---
 
 <h2 id="projects">🧩 Projects</h2>
 
-### 🔹 Software Engineer Job Hunter 2026
-Career management platform to organize and drive a job search end-to-end.
-
-- Backend: Java 21 / Spring Boot 3, PostgreSQL, Redis
-- Frontend: React / TypeScript / Vite
-- Containerized with Docker; actively in development
-
-### 🔹 Order Booking Extractor
-Windows desktop app automating Purchase Order extraction from Outlook into Excel for MCE.
-
-- Python, CustomTkinter, pywin32
-- Parses PDF (incl. scanned/OCR), Excel, Word, and SAP HTML attachments into a single structured Excel report
-- Modular OOP architecture with confidence scoring and duplicate detection
 
 ### 🔹 Business Intelligence Hub
 Multi-tab BI dashboard system for MCE and Malgudi Associates.
@@ -110,34 +96,12 @@ Multi-tab BI dashboard system for MCE and Malgudi Associates.
 - Tabs: Lead Tracker, Sales, Projects, Services, Design, Accounts
 - Node.js / Express backend, Chart.js visualizations, live Google Sheets integration, LAN-hosted with login
 
-### 🔹 Malgudi Cranes & Components — Full-Stack Website
-Client-facing corporate site rebuilt as a full-stack deliverable and portfolio piece.
-
-- Node.js, Express, Handlebars templating
-- Industrial, premium aesthetic; fully responsive
-
-### 🔹 Employee Task Tracker
-🔗 **Live Demo:** https://hrgroupstasktracker.netlify.app/
-
-React-based task management dashboard built to digitize manual operational tracking.
-
-- REST API integration (GET, POST, PATCH), React Hooks for real-time UI state
-- Node.js + Express backend with JSON Server mock, deployed via Netlify and Render
-- Reduced manual task follow-up effort through a structured dashboard approach
-
 ### 🔹 Friday — AI Executive Assistant
 Desktop AI assistant inspired by Iron Man's F.R.I.D.A.Y.
 
 - Electron, React / TypeScript, Node.js / Express, Python FastAPI sidecar
 
 ---
-
-<h2 id="building">🚧 Currently Building</h2>
-
-- Continuing "Software Engineer Job Hunter 2026" (Phase 2+)
-- Adding authentication and a real Node.js + MongoDB backend to Employee Task Tracker
-- Expanding "Friday" AI assistant capabilities
-- Refining Order Booking Extractor's enterprise feature set (SQLite storage, PyInstaller build)
 
 ---
 
