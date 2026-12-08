@@ -36,7 +36,7 @@
 <table width="100%" cellpadding="20" cellspacing="0">
 <tr>
 <td width="35%" align="center">
-  <img src="https://raw.githubusercontent.com/hr014/hr014/main/assets/profile.png" width="170" style="border-radius:50%" />
+  <img src="https://github.com/hr014.png?size=340" width="170" height="170" alt="Harsh Raja" />
 </td>
 <td width="65%" align="left">
 <h3>Welcome to my GitHub profile 👋</h3>
@@ -139,25 +139,20 @@ Career management platform to track and manage the software engineering job sear
 
 <h2 id="activity">📊 GitHub Activity & Contribution Tracking</h2>
 
-<!-- Contribution graph (last 31 days) -->
+<!-- Contribution calendar -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hr014&bg_color=0d1117&color=61DAFB&line=405DE6&point=ffffff&area=true&area_color=405DE6&hide_border=true&title_color=61DAFB" alt="Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/405DE6/hr014" alt="hr014 GitHub contribution chart" width="100%" />
 </p>
 
-<!-- Stats row -->
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hr014&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hr014&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<!-- Streak -->
+<!-- Streak + total contributions -->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=hr014&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<!-- Trophies -->
+<!-- Quick stats badges -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hr014&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <a href="https://github.com/hr014?tab=repositories"><img src="https://img.shields.io/github/followers/hr014?label=Followers&style=for-the-badge&color=405DE6&logo=github" /></a>
+  <a href="https://github.com/hr014?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-View%20All-405DE6?style=for-the-badge&logo=github" /></a>
 </p>
 
 ---
