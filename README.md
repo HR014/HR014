@@ -36,7 +36,7 @@
 <table width="100%" cellpadding="20" cellspacing="0">
 <tr>
 <td width="35%" align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1BivX2qzGvIWGDaI4CX16QIQExMhJBm5N" width="170" />
+  <img src="https://raw.githubusercontent.com/hr014/hr014/main/assets/profile.png" width="170" style="border-radius:50%" />
 </td>
 <td width="65%" align="left">
 <h3>Welcome to my GitHub profile 👋</h3>
