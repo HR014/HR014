@@ -25,24 +25,18 @@
 <p align="center">
   <a href="#about"><b>About</b></a> •
   <a href="#projects"><b>Projects</b></a> •
-  <a href="#building"><b>Currently Building</b></a> •
   <a href="#tech"><b>Tech Stack</b></a> •
+  <a href="#activity"><b>Contributions</b></a> •
   <a href="#contact"><b>Contact</b></a>
 </p>
 <br>
 
-<!-- Glass Intro -->
+<!-- Intro -->
 <div align="center">
-<table width="100%" cellpadding="20" cellspacing="0"
-style="background: rgba(255,255,255,0.65);
-border-radius:18px;
-border:1px solid rgba(200,200,200,0.4);
-box-shadow:0 8px 24px rgba(0,0,0,0.08);">
+<table width="100%" cellpadding="20" cellspacing="0">
 <tr>
 <td width="35%" align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1BivX2qzGvIWGDaI4CX16QIQExMhJBm5N"
-       width="170"
-       style="border-radius:50%; box-shadow:0px 6px 18px rgba(0,0,0,0.15);" />
+  <img src="https://drive.google.com/uc?export=view&id=1BivX2qzGvIWGDaI4CX16QIQExMhJBm5N" width="170" />
 </td>
 <td width="65%" align="left">
 <h3>Welcome to my GitHub profile 👋</h3>
@@ -58,7 +52,6 @@ Feel free to explore, collaborate, fork, or contribute to any project.
 <p><strong>Thanks for visiting — see you around! 🚀</strong></p>
 <p>
 <em>Eat. Sleep. Code. Repeat.</em>
-<img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="22"/>
 </p>
 </td>
 </tr>
@@ -71,7 +64,7 @@ Feel free to explore, collaborate, fork, or contribute to any project.
 
 - Engineer building scalable frontend, full-stack, and automation systems
 - Strong focus on React, Node.js/Express, REST APIs, and clean architecture
-- Growing experience with Java/Spring Boot, PostgreSQL, Redis, and Docker
+- Growing experience with Java/Spring Boot, PostgreSQL, MySQL, Redis, and Docker
 - Builds Python automation tools (Outlook/Excel pipelines) alongside web apps
 - Passionate about modular, maintainable, production-ready code
 
@@ -80,15 +73,14 @@ Feel free to explore, collaborate, fork, or contribute to any project.
 <h2 id="timeline">📌 Career Timeline</h2>
 
 <ul>
-<li><b>2020 – 2024:</b> B.E. in Information Technology – Core programming & web foundations.</li>
+<li><b>2020 – 2024:</b> B.E. in Information Technology – core programming & web foundations.</li>
 <li><b>2023:</b> Built secure backend systems and frontend dashboards.</li>
 <li><b>2024 – Present:</b> MCE — building internal web apps, BI dashboards, and automation tools alongside engineering work.</li>
-
+</ul>
 
 ---
 
 <h2 id="projects">🧩 Projects</h2>
-
 
 ### 🔹 Business Intelligence Hub
 Multi-tab BI dashboard system for MCE and Malgudi Associates.
@@ -101,14 +93,33 @@ Desktop AI assistant inspired by Iron Man's F.R.I.D.A.Y.
 
 - Electron, React / TypeScript, Node.js / Express, Python FastAPI sidecar
 
+### 🔹 ERP System
+Enterprise ERP for a manufacturing / engineering company, built in phases.
+
+- Spring Boot, React, MySQL
+
+### 🔹 Order Booking Extractor
+Python desktop app that automates Purchase Order extraction from Outlook emails into Excel.
+
+- Python, CustomTkinter, pywin32
+
+### 🔹 Software Engineer Job Hunter 2026
+Career management platform to track and manage the software engineering job search.
+
 ---
+
+<h2 id="building">🚧 Currently Building</h2>
+
+- Expanding the ERP system phase by phase
+- Growing Friday into a fuller desktop assistant
+- Sharpening MERN and TypeScript skills through real projects
 
 ---
 
 <h2 id="tech">🛠 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,mongodb,postgres,redis,java,spring,docker,python,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,mongodb,postgres,mysql,redis,java,spring,docker,python,html,css,git,github" />
 </p>
 
 ---
@@ -126,18 +137,35 @@ Desktop AI assistant inspired by Iron Man's F.R.I.D.A.Y.
 
 ---
 
-<h2 id="activity">📊 GitHub Activity</h2>
+<h2 id="activity">📊 GitHub Activity & Contribution Tracking</h2>
 
+<!-- Contribution graph (last 31 days) -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hr014&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hr014&bg_color=0d1117&color=61DAFB&line=405DE6&point=ffffff&area=true&area_color=405DE6&hide_border=true&title_color=61DAFB" alt="Contribution Graph" width="100%" />
+</p>
+
+<!-- Stats row -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hr014&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hr014&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<!-- Streak -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=hr014&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<!-- Trophies -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hr014&theme=tokyonight&no-frame=true&row=1&column=7" />
 </p>
 
 ---
 
 <h2 id="contact">🤝 Let's Connect</h2>
 
-- 📧 harshraja91100@gmail.com  
-- 💼 Open to Software Engineer / Frontend / MERN Stack opportunities  
+- 📧 harshraja91100@gmail.com
+- 💼 Open to Software Engineer / Frontend / MERN Stack opportunities
 - ⭐ Feel free to fork, collaborate, or connect!
 
 <p align="center">
@@ -149,7 +177,6 @@ Desktop AI assistant inspired by Iron Man's F.R.I.D.A.Y.
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:405DE6,100:61DAFB&height=3&section=header" />
